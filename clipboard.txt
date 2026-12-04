@@ -475,3 +475,37 @@ co bys byl býval udělal
 what you wish you did
 Někdo, kdo klade příliš mnoho osobních otázek, je zvědavý.
 Someone who asks too many personal questions is nosy.
+Působí poněkud těžce.
+It has a slightly heavy feeling to it
+Na tom, kde ses to naučil, záleží čím dál méně.
+where you learned it matters less and less.
+I když je možná nepoužívej jako svůj hlavní argument v rozhovoru s rodiči.
+Though maybe don't use them as your main argument with your parents.
+Většina z nás potřebuje trochu vnějšího tlaku, abychom věci skutečně dotáhli do konce.
+Most of us need a bit of external pressure to actually follow through.
+skutečně
+genuinely
+Přístup k informacím je dnes svým způsobem šílený.
+the access to knowledge now is kind of insane
+lidé, kteří nikdy nechodili na vysokou školu a vedlo se jim docela dobře
+people who never went to university and did just fine
+Ale myslím, že
+But I think
+Ale opravdu si myslím
+But I do think
+to pokušení by tu bylo
+the temptation would be there
+Jaký na to máš osobně názor?
+What's your take on it personally?
+Je to podvádění?
+is it cheating?
+Učitelé zatím vlastně nevědí, co s tím dělat.
+teachers don't really know what to do about it yet
+arm-none-eabi-nm -C Scheduler.o
+Myslím, že lidé, kteří jsou skutečně vnitřně motivovaní, se toho prostřednictvím samostatného studia naučí více, než se kdy naučili ve školní třídě.
+I think the people who are genuinely self-motivated learn more through self-directed study than they ever did in a classroom
+Proti tomu bych se trochu ohradil.
+I'd push back on that a little
+Někdo jiný určuje rozvrh a vy se musíte dostavit.
+Someone else sets the schedule and you have to show up.
+To je jedna z nedoceněných výhod tradičního vzdělávání.
